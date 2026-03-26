@@ -21,3 +21,14 @@ print("Toca la bolita de energía o puntos:", score(True, True))
 print("Solo toca la bolita de energía (no puntos):", score(True, False))
 print("Solo toca puntos (no la bolita de energía):", score(False, True))
 print("No toca nada:", score(False, False))
+
+#3ra Función  - Regla No. 3: Definir si Pac-Man pierde
+#Condición "not": Devuelve el contrario del resultado (not True = False; not False = True)
+def lose(tiene_poder, tocando_fantasma):
+	return tocando_fantasma and not tiene_poder
+
+#Mensaje en Consola
+print("Regla No. 3 - Definir si Pac-Man pierde")
+print("Tiene poder y toca fantasma:", lose(True, True)) 
+print("No tiene poder y toca al fantasma:", lose(False, True))  #Siendo esta verdadera porque pierde si toca al fantasma y NO tiene poder
+print("No toca al fantasma:", lose(False, False)) 
