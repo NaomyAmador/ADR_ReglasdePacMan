@@ -4,9 +4,20 @@ def eat_ghost(tiene_poder, tocando_fantasma):
 	return tiene_poder and tocando_fantasma
 
 #Mensaje en Consola
-print("Regla No. 1 - Definir si PacMac se come un Fantasma")
+print("Regla No. 1 - Definir si Pac-Mac se come un Fantasma")
 print("Tiene poder y toca al fantasma:", eat_ghost(True, True))
 print("Tiene poder y no toca al fantasma:", eat_ghost(True, False))
 print("No tiene poder y toca al fantasma:", eat_ghost(False, True))
 print("No tiene poder y no toca al fantasma:", eat_ghost(False, False))
 
+#2da Función - Regla No. 2: Definir si Pac-Man anota puntos
+#Condición "or": Solo da True si al menos una condición es verdadera
+def score(tocando_bolita_energia, tocando_punto):
+	return tocando_bolita_energia or tocando_punto
+
+#Mensaje en Consola
+print("Regla No. 2 - Definir si Pac-Man anota puntos")
+print("Toca la bolita de energía o puntos:", score(True, True))
+print("Solo toca la bolita de energía (no puntos):", score(True, False))
+print("Solo toca puntos (no la bolita de energía):", score(False, True))
+print("No toca nada:", score(False, False))
